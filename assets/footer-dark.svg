@@ -1,0 +1,35 @@
+<svg width="1200" height="96" viewBox="0 0 1200 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Research. Build. Ship. Repeat. — Muhamad Abdul Rohman">
+  <defs>
+    <linearGradient id="fBgD" x1="0" y1="0" x2="1200" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="fLineD" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fWaveD" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.14"/>
+    </linearGradient>
+    <clipPath id="fClipD">
+      <rect x="1" y="1" width="1198" height="94" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClipD)">
+    <rect x="1" y="1" width="1198" height="94" rx="14" fill="url(#fBgD)"/>
+    <path d="M0 62 C 260 22, 480 92, 760 54 C 950 28, 1080 68, 1200 46 L 1200 96 L 0 96 Z" fill="url(#fWaveD)"/>
+    <rect x="1" y="1" width="1198" height="2" fill="url(#fLineD)"/>
+    <text x="600" y="42" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="3.5">
+      RESEARCH  •  BUILD  •  SHIP  •  REPEAT
+    </text>
+    <text x="600" y="68" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500">
+      Crafted in Bogor, Indonesia (UTC+7)  •  github.com/Supermans21  •  linkedin.com/in/supermans
+    </text>
+  </g>
+  <rect x="1" y="1" width="1198" height="94" rx="14" stroke="#1E293B" stroke-width="1.2"/>
+</svg>

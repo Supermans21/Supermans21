@@ -1,27 +1,196 @@
-# 💫 About Me:
-Backend-focused Student Developer  <br>Vocational High School (PPLG) | Grade 11  <br><br>Backend • Automation (n8n) • WhatsApp Bots<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Muhamad Abdul Rohman — Full-Stack & Shopify Developer Intern @ Expatify" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=38&lines=Shopify+%26+Full-Stack+Developer+Intern+%40+Expatify;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Go+%E2%80%A2+Shopify+Liquid;Top+10%25+Distinguished+Graduate+%E2%80%94+DBS+Coding+Camp+2026;Building+E-Commerce%2C+Web+Tools+%26+AI+Automation+Systems" alt="Typing SVG" />
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/omannn_21) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/supermans_21) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Muhamad Abdul Rohman) 
-
-# 💻 Tech Stack:
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Alpine.js](https://img.shields.io/badge/alpinejs-white.svg?style=for-the-badge&logo=alpinedotjs&logoColor=%238BC0D0) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Esbuild](https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Oman21-skanic&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Oman21-skanic&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Oman21-skanic&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Oman21-skanic&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Oman21-skanic&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.linkedin.com/in/supermans">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:muhammadrohman692@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
+  <a href="https://www.instagram.com/supermans_21">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.tiktok.com/@oman_214">
+    <img src="https://img.shields.io/badge/TikTok-111827?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Supermans21&label=VIEWS&color=0284C7&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Oman21-skanic&icon=10&color=5)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### ⚡ What I Build
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛍️ Shopify &amp; E-Commerce Engineering</h4>
+      Developing production storefronts at <a href="https://expatify.co.id"><strong>Expatify</strong></a> (Official Shopify Partner Agency). Modular <strong>Horizon &amp; Dawn</strong> architectures, dynamic Metaobjects/Metafields, Web Components, Core Web Vitals (LCP) optimization, and custom full-stack Shopify apps.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 Full-Stack Web Applications</h4>
+      Designing end-to-end web platforms and REST APIs with <strong>TypeScript, Next.js, React, Node.js/Express, Go,</strong> and <strong>Laravel</strong>—backed by PostgreSQL, Supabase, Prisma, and MongoDB with clean, maintainable architecture.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧪 Developer Tooling &amp; Performance</h4>
+      Shipping practical utilities from scratch—from zero-dependency HTTP load testing &amp; security header auditing (<strong>BebanLab</strong>) to browser extensions, catalog scrapers, and reusable MSME web starter kits.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 AI Pipelines &amp; Automation</h4>
+      Building deterministic programmatic media workflows (<strong>Remotion + FFmpeg</strong>), WhatsApp bots (<strong>Node.js</strong>), and automated workflow pipelines (<strong>n8n</strong>) that turn repetitive processes into reliable systems.
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,go,php,py,nextjs,react,astro,tailwind,nodejs,express,nestjs&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,go,php,py,nextjs,react,astro,tailwind,nodejs,express,nestjs&perline=12&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,go,php,py,nextjs,react,astro,tailwind,nodejs,express,nestjs&perline=12&theme=dark" alt="Languages & Frameworks" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel,prisma,postgres,supabase,mongodb,mysql,sqlite,redis,docker,git,vercel,figma&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=laravel,prisma,postgres,supabase,mongodb,mysql,sqlite,redis,docker,git,vercel,figma&perline=12&theme=light" />
+    <img src="https://skillicons.dev/icons?i=laravel,prisma,postgres,supabase,mongodb,mysql,sqlite,redis,docker,git,vercel,figma&perline=12&theme=dark" alt="Databases, Cloud & Tools" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Shopify_Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify Liquid" />
+  <img src="https://img.shields.io/badge/Shopify_Polaris-008060?style=flat-square&logo=shopify&logoColor=white" alt="Shopify Polaris" />
+  <img src="https://img.shields.io/badge/React_Router_v7-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router v7" />
+  <img src="https://img.shields.io/badge/n8n_Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Remotion-0B84F3?style=flat-square&logo=react&logoColor=white" alt="Remotion" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔥 <a href="https://github.com/Supermans21/BebanLab">BebanLab</a></h4>
+      Zero-dependency Node.js HTTP load/stress testing, automatic breaking-point diagnosis, and security header audit workbench with real-time metrics &amp; isolated demo target.<br /><br />
+      <code>Node.js</code> <code>Zero-Deps</code> <code>HTTP Benchmark</code> <code>Security Audit</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏪 <a href="https://github.com/Supermans21/Dashboard-UMKM">DashUMKM</a> &nbsp;·&nbsp; <a href="https://dashumkm.vercel.app/">Live ↗</a></h4>
+      Unified multi-channel seller dashboard &amp; automated inventory engine for Indonesian MSMEs (TikTok Shop, Shopee, Tokopedia). Built as <strong>DBS Coding Camp 2026 Capstone</strong>.<br /><br />
+      <code>React</code> <code>Express.js</code> <code>MongoDB</code> <code>Tailwind CSS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏷️ <a href="https://github.com/Supermans21/exp-scaffold-app">Shopify QR &amp; Smart Discount App</a> &nbsp;·&nbsp; <a href="https://qr-code-generator-two-silk.vercel.app">Live ↗</a></h4>
+      Full-stack Shopify custom app featuring Polaris admin search/filters, Metaobjects storage, auto-apply discount codes, bulk ZIP export, and printable sticker sheets.<br /><br />
+      <code>React Router v7</code> <code>Shopify Polaris</code> <code>Prisma</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏫 <a href="https://github.com/Supermans21/laravel-peminjaman-siswa">School Inventory Manager</a></h4>
+      End-to-end digital equipment lending, tracking, and administration web app built to modernize school laboratory &amp; student inventory workflows.<br /><br />
+      <code>Laravel</code> <code>React</code> <code>Inertia.js</code> <code>SQLite</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>📂 More Public Projects &amp; Experiments</strong></summary>
+  <br />
+
+  | Project | Description | Stack |
+  |---|---|---|
+  | **[golang-restful-api](https://github.com/Supermans21/golang-restful-api)** | Clean RESTful backend service engineered in Go | `Go` `REST API` |
+  | **[2026-02-ecommerce-gogin](https://github.com/Supermans21/2026-02-ecommerce-gogin)** | Modern storefront frontend paired with Go/Gin architecture | `Astro` `Go` `Gin` |
+  | **[nodejs-bot-wa](https://github.com/Supermans21/nodejs-bot-wa)** | Automated WhatsApp messaging &amp; utility bot | `Node.js` `JavaScript` |
+  | **[Tenangin (CROWD IT 2026)](https://github.com/Supermans21/CROWDIT2026_kitacintaMBG.)** | AI-assisted mental wellness &amp; self-healing platform built for CROWD IT 2026 | `HTML` `CSS` `JavaScript` |
+  | **[SepedaKu](https://github.com/Supermans21/SepedaKu)** | Bicycle rental management system with automated fee calculation &amp; timers | `PHP` `JavaScript` `PostgreSQL` |
+
+</details>
+
+---
+
+### 🏆 Experience & Milestones
+
+| Period | Role / Milestone | Organization |
+|---|---|---|
+| **2026 – Present** | **Shopify & Full-Stack Developer Intern** | **[Expatify](https://expatify.co.id)** *(Official Shopify Partner Agency)* |
+| **2026** | **Distinguished Graduate (Top 10% of 500+)** | **Coding Camp 2026 by DBS Foundation** |
+| **2025 – 2026** | **Student Council President (Ketua OSIS)** | **SMK Negeri 1 Ciomas** *(Led 50+ council members & 1,000+ students)* |
+| **2024 – 2027** | **Software Engineering (PPLG) Student** | **SMK Negeri 1 Ciomas** · *Semi-Finalist JHIC · Peer Web Dev Mentor* |
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Supermans21&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Supermans21&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Supermans21&theme=github_dark" alt="Supermans21 Profile Summary" width="700" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Supermans21&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Supermans21&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Supermans21&theme=github_dark" alt="Supermans21 Stats" width="344" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Supermans21&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Supermans21&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Supermans21&theme=github_dark" alt="Supermans21 Top Languages" width="344" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Supermans21&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Supermans21&theme=default&hide_border=true&background=FFFFFF&ring=0284C7&fire=0284C7&currStreakLabel=0284C7" />
+    <img src="https://streak-stats.demolab.com?user=Supermans21&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="Supermans21 GitHub Streak" width="495" />
+  </picture>
+</p>
+
+<!--
+  🐍 Optional Contribution Snake:
+  After running Actions → "Generate Contribution Snake" once (which creates the `output` branch),
+  uncomment the block below (and change `Supermans21/Supermans21` to match your repo name):
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Supermans21/Supermans21/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Supermans21/Supermans21/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Supermans21/Supermans21/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+-->
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Research. Build. Ship. Repeat." src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+</p>

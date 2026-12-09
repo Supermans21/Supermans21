@@ -1,0 +1,118 @@
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Muhamad Abdul Rohman — Full-Stack and Shopify Developer Intern at Expatify">
+  <defs>
+    <linearGradient id="bgGradL" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <radialGradient id="glowCyanL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 70) rotate(24) scale(460 220)">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigoL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 255) rotate(-18) scale(440 210)">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLineL" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0284C7" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#4F46E5" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGridL" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.32"/>
+    </pattern>
+    <clipPath id="cardClipL">
+      <rect x="1" y="1" width="1198" height="308" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipL)">
+    <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#bgGradL)"/>
+    <rect x="1" y="1" width="1198" height="308" fill="url(#dotGridL)"/>
+    <rect x="1" y="1" width="1198" height="308" fill="url(#glowCyanL)"/>
+    <rect x="1" y="1" width="1198" height="308" fill="url(#glowIndigoL)"/>
+
+    <!-- Top Chrome Bar -->
+    <rect x="1" y="1" width="1198" height="44" fill="#F1F5F9" fill-opacity="0.88"/>
+    <line x1="1" y1="45" x2="1199" y2="45" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="1" y="1" width="1198" height="2.5" fill="url(#accentLineL)"/>
+
+    <!-- Window Dots -->
+    <circle cx="28" cy="23" r="5" fill="#EF4444" fill-opacity="0.85"/>
+    <circle cx="46" cy="23" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+    <circle cx="64" cy="23" r="5" fill="#10B981" fill-opacity="0.85"/>
+
+    <!-- Terminal Path -->
+    <text x="86" y="27" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500">
+      supermans21@bogor:~/profile — zsh
+    </text>
+
+    <!-- Status Pill -->
+    <rect x="962" y="11" width="208" height="24" rx="12" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+    <circle cx="978" cy="23" r="4" fill="#16A34A">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="990" y="26.5" fill="#166534" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">
+      OPEN TO COLLAB &amp; HIRE
+    </text>
+
+    <!-- Left Hero Copy -->
+    <text x="56" y="92" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="2.2">
+      FULL-STACK &amp; SHOPIFY DEVELOPER  //  @SUPERMANS21
+    </text>
+
+    <text x="56" y="148" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">
+      Muhamad Abdul Rohman
+    </text>
+
+    <text x="56" y="184" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">
+      Building modular Shopify storefronts, full-stack web apps &amp; AI automation.
+    </text>
+
+    <text x="56" y="209" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">
+      Software Engineering (PPLG) at SMK Negeri 1 Ciomas  •  Bogor, Indonesia
+    </text>
+
+    <!-- Right Mini Code Card -->
+    <rect x="756" y="62" width="388" height="158" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="756" y="62" width="388" height="28" rx="12" fill="#F8FAFC"/>
+    <rect x="756" y="80" width="388" height="10" fill="#F8FAFC"/>
+    <line x1="756" y1="90" x2="1144" y2="90" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="772" y="80" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">
+      supermans.config.ts
+    </text>
+    <text x="1108" y="80" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">
+      TS
+    </text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      <text x="772" y="112"><tspan fill="#7C3AED">export const</tspan><tspan fill="#0F172A"> dev = {</tspan></text>
+      <text x="786" y="131"><tspan fill="#64748B">role:  </tspan><tspan fill="#059669">"Intern @ Expatify"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="786" y="150"><tspan fill="#64748B">stack: </tspan><tspan fill="#0284C7">["TS", "Next", "Node", "Liquid"]</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="786" y="169"><tspan fill="#64748B">award: </tspan><tspan fill="#B45309">"Top 10% DBS Camp '26"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="786" y="188"><tspan fill="#64748B">motto: </tspan><tspan fill="#BE185D">"Research. Build. Ship."</tspan></text>
+      <text x="772" y="207" fill="#0F172A">};</text>
+    </g>
+
+    <!-- Bottom 3 Highlight Pills -->
+    <g>
+      <rect x="56" y="238" width="348" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="68" y="250" width="4" height="20" rx="2" fill="#0284C7"/>
+      <text x="84" y="257" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">CURRENT ROLE</text>
+      <text x="84" y="273" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Shopify &amp; Full-Stack Intern @ Expatify</text>
+
+      <rect x="420" y="238" width="348" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="432" y="250" width="4" height="20" rx="2" fill="#4F46E5"/>
+      <text x="448" y="257" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">RECOGNITION</text>
+      <text x="448" y="273" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Top 10% DBS Foundation Coding Camp '26</text>
+
+      <rect x="784" y="238" width="360" height="44" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="796" y="250" width="4" height="20" rx="2" fill="#059669"/>
+      <text x="812" y="257" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">LEADERSHIP</text>
+      <text x="812" y="273" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Student Council President '25–'26 (OSIS)</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="308" rx="18" stroke="#CBD5E1" stroke-width="1.5"/>
+</svg>
